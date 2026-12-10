@@ -1,0 +1,5 @@
+# 其他物料,不纳入版本管理
+xiangqin/doc/
+
+# macOS
+.DS_Store
